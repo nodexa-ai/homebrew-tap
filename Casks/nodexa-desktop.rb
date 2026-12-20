@@ -1,6 +1,6 @@
 cask "nodexa-desktop" do
-  version "1.0.4"
-  sha256 "c5b9c0f401400fe4585a4777474272d38fc8666c85473f6b351eb41de0dcac87"
+  version "1.0.5"
+  sha256 "8b46820c90e63d69a91e24561612c03aa05f23f38dfc590153311b61e9a735d4"
 
   url "https://downloads.nodexa.cloud/desktop/nodexa-desktop-#{version}-arm64.dmg"
   name "Nodexa Desktop"
